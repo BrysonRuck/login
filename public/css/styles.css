@@ -1,0 +1,21 @@
+
+
+
+#navbar {
+    background-color: #15488b;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 12px 20px;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+ button{
+    color:rgb(45, 237, 202);
+    background-color: rgb(44, 28, 94);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+
+}
+body{
+    background-color: lightgrey;
+}

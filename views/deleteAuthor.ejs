@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h1> Delete Author</h1>
+    <%- include('partials/navbar') %>
+
+
+
+    <form action="/updateAuthor" method="POST">
+        <input type="hidden" name="authorId" value="<%= authorInfo[0].authorId %>">
+       <H1>are you sure?</H1>
+
+        <button> Delete Author </button>
+
+    </form>
+
+
+</body>
+</html>
